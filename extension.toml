@@ -1,0 +1,16 @@
+id = "marko-js-zed"
+name = "Marko Language Support"
+version = "0.0.1"
+schema_version = 1
+authors = ["frostedkitsune <frostedkitsune@protonmail.com>"]
+description = "Marko Syntax Highlighting, Pretty-printing, TypeScript, IntelliSense, and more"
+repository = "https://github.com/frostedkitsune/marko-zed-extension"
+
+[language_servers.marko-language-server]
+name = "Marko Language Server"
+language = "Marko"
+
+
+[grammars.marko]
+repository = "https://github.com/frostedkitsune/tree-sitter-marko"
+commit = "0fd8b169263a70f6bb7a670a2d4f1c402cb1fbeb"

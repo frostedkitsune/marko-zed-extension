@@ -1,0 +1,5 @@
+name = "Marko"
+grammar = "marko"
+path_suffixes = ["marko"]      # https://markojs.com/docs/tutorial/fundamentals#components
+line_comments = ["// "]        # https://markojs.com/docs/reference/language#comments
+block_comments = ["/*", "*/"]  # https://markojs.com/docs/reference/language#comments
